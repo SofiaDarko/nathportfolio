@@ -1,9 +1,8 @@
-# Ignore system files
-.DS_Store
-Thumbs.db
-
-# Ignore editor settings
-.vscode/
-
-# Ignore node modules if any
 node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
